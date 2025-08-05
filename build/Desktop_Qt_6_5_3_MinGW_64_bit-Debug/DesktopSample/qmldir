@@ -1,0 +1,5 @@
+module DesktopSample
+typeinfo appDesktopSample.qmltypes
+prefer :/qt/qml/DesktopSample/
+Main 1.0 Main.qml
+

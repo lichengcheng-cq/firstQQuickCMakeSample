@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/DesktopSample/">
+    <file alias="Main.qml">D:/QtDocunment/DesktopSample/Main.qml</file>
+    <file alias="img/2.png">D:/QtDocunment/DesktopSample/img/2.png</file>
+  </qresource>
+</RCC>
+

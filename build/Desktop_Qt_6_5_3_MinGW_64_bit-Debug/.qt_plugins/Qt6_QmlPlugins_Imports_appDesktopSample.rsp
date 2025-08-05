@@ -1,0 +1,14 @@
+-rootPath
+D:/QtDocunment/DesktopSample
+-cmake-output
+-output-file
+D:/QtDocunment/DesktopSample/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.qt_plugins/Qt6_QmlPlugins_Imports_appDesktopSample.cmake
+-importPath
+D:/QtDocunment/DesktopSample/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/DesktopSample
+-importPath
+D:/QtDocunment/DesktopSample/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug
+-importPath
+D:/ForWork/Qt/6.5.3/mingw_64/./qml
+-qrcFiles
+D:/QtDocunment/DesktopSample/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmake_DesktopSample.qrc
+D:/QtDocunment/DesktopSample/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/appDesktopSample_raw_qml_0.qrc
